@@ -1,0 +1,79 @@
+{
+    "bot": {
+        "token": "your_token",
+        "prefix": "!",
+		"server": 123456
+    },
+    "activity": {
+        "type": "playing",
+        "name": "🎮",
+        "start": "1970-01-01",
+        "assets": {
+            "large_image": "your_image_key",
+            "large_text": "🎮"
+        }
+    },
+    "status": "XXX",
+    "channels": {
+        "invite": 123456,
+        "joinlogs": 123456,
+        "honeypot": 123456
+    },
+    "score": {        
+        "reward": 1,
+        "daily": 8,
+        "threshold": 256,
+        "limit": 512,        
+        "passive_role": 123456,
+        "active_role": 123456
+    },
+    "email": {        
+		"UNVERIFIED_ROLE_ID": 123456,
+		"VERIFIED_ROLE_ID": 123456,
+		"EMAIL_NAME": "your_email_name",
+		"EMAIL_ADDRESS": "your_email_address",
+		"EMAIL_PASSWORD": "your_email_password",
+		"SMTP_SERVER": "your_smtp_server",
+		"SMTP_PORT": 587,
+		"ALLOWED_DOMAIN": ["your_allowed_domain1.com", "your_allowed_domain2.com", "your_allowed_domain3.com"]
+    },
+    "interactions": {
+        "duelist": true,
+        "lover": true
+    },
+    "love": {
+        "love_spot_text": [
+            "Hotel by the ocean",
+            "Secret area",
+            "Piano bar in the night",
+            "Stage by the sun panels",
+            "Basketball court in the snow",
+            "Mall in a futuristic city",
+            "Cabin in outer space",
+            "Meadow near the lighthouse",
+            "Island lost faraway"
+        ],
+        "love_compatibility_text_1": [
+            "An intense love, like a meteor.",
+            "An honest, pure relationship.",
+            "A deep love, beyond time or dimension",
+            "A carefree love.",
+            "A love that will overcome any obstacle.",
+            "The more you meet, the more you love.",
+            "A love filled with affection and kindness.",
+            "A discreet love that burns slowly.",
+            "A burning love unnoticed by others."
+        ],
+        "love_compatibility_text_2": [
+            "Have an open feeling about falling in love.",
+            "Enjoy long, relaxing hours together.",
+            "The love you feel is comforting.",
+            "An ideal relationship for you both.",
+            "You will always be on the same wavelength.",
+            "A relationship unlike any other.",
+            "All your needs will be fulfilled.",
+            "Don't question each other's feelings.",
+            "Don't move too fast, or else..."
+        ]
+    }
+}
